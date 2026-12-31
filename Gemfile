@@ -1,6 +1,8 @@
 source "https://rubygems.org"
 
-gem "github-pages", group: :jekyll_plugins
+# gem "github-pages", group: :jekyll_plugins
+gem "jekyll"
+gem "minimal-mistakes-jekyll"
 
 # Remote theme support for Minimal Mistakes
 gem "jekyll-remote-theme"
