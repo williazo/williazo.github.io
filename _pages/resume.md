@@ -3,4 +3,6 @@ title: "Resume"
 permalink: /resume/
 ---
 
-<iframe src="../pdf_files/resume.pdf" width = "100%" height="800em"></iframe>
+[Download PDF](/pdf_files/resume.pdf){: .btn .btn--primary}
+
+<iframe src="/pdf_files/resume.pdf" title="Resume" width="100%" height="800"></iframe>

@@ -1,0 +1,15 @@
+---
+---
+
+$primary-color: #7A1F2B;
+$link-color: #7A1F2B;
+$background-color: #ffffff;
+
+@charset "utf-8";
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+h1, h2, h3, .site-title { font-family: "EB Garamond", Georgia, serif; color: #7A1F2B; }
+h2 { border-bottom: 2px solid #B08D57 !important; }
+.page__footer { border-top: 3px solid #B08D57; }
+.btn--primary { color: #fff !important; }
