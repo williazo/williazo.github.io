@@ -1,8 +1,10 @@
 ---
 title: "Curriculum Vitae"
 permalink: /cv/
+author_profile: false
+classes: wide
 ---
 
-[Download PDF](/pdf_files/Justin_Williams_CV.pdf){: .btn .btn--primary}
+[<i class="fas fa-download"></i> Download PDF](/pdf_files/Justin_Williams_CV.pdf){: .btn .btn--inverse}
 
-<iframe src="/pdf_files/Justin_Williams_CV.pdf" title="Curriculum Vitae" width="100%" height="800"></iframe>
+<iframe class="pdf-view" src="/pdf_files/Justin_Williams_CV.pdf" title="Curriculum Vitae"></iframe>

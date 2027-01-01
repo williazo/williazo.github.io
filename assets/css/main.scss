@@ -13,3 +13,23 @@ h1, h2, h3, .site-title { font-family: "EB Garamond", Georgia, serif; color: #7A
 h2 { border-bottom: 2px solid #B08D57 !important; }
 .page__footer { border-top: 3px solid #B08D57; }
 .btn--primary { color: #fff !important; }
+
+/* Refinements */
+html { font-size: 16px; }
+@media (min-width: 80em) { html { font-size: 17px; } }
+h2 { border-bottom: 1px solid #e3d5bb !important; padding-bottom: .25em; }
+.page__content .btn { font-size: .75rem; padding: .45em .9em; margin-bottom: .5em; border-radius: 3px; text-decoration: none; }
+.page__content .btn--inverse { border: 1px solid #7A1F2B !important; color: #7A1F2B !important; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+.card { border: 1px solid #e6e1d8; border-top: 3px solid #7A1F2B; border-radius: 4px; padding: 0 1rem; }
+.page__content .card h2 { border: 0 !important; margin: .8em 0 .3em; }
+.page__content .card p { font-size: .85em; margin-bottom: .7em; }
+
+.pubs li { font-size: .85em; margin-bottom: .6em; }
+
+.gallery-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: .75rem; }
+.gallery-row figure { display: block; margin: 0; }
+.page__content .gallery-row img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
+
+.pdf-view { width: 100%; height: 85vh; min-height: 30rem; border: 1px solid #e6e1d8; border-radius: 4px; }

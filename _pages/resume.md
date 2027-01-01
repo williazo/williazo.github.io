@@ -1,8 +1,10 @@
 ---
 title: "Resume"
 permalink: /resume/
+author_profile: false
+classes: wide
 ---
 
-[Download PDF](/pdf_files/resume.pdf){: .btn .btn--primary}
+[<i class="fas fa-download"></i> Download PDF](/pdf_files/resume.pdf){: .btn .btn--inverse}
 
-<iframe src="/pdf_files/resume.pdf" title="Resume" width="100%" height="800"></iframe>
+<iframe class="pdf-view" src="/pdf_files/resume.pdf" title="Resume"></iframe>

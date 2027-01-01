@@ -9,7 +9,7 @@ permalink: /publications/
 - **Modeling observations with a detection limit** (2020, BMC Medical Research Methodology). [Article](https://doi.org/10.1186/s12874-020-01032-9)
 - **microbiomeDASim** (2020, F1000Research). [Article](https://doi.org/10.12688/f1000research.20660.2)
 
-[Dissertation defense slides](/presentations/propensity_project/Defense/defense_pres.html){: .btn .btn--inverse}
+[Dissertation defense slides](/presentations/propensity_project/Defense/defense_pres.html)
 
 ## All publications
 
@@ -32,5 +32,6 @@ permalink: /publications/
 1. Gulsrud, A., Carr, T., **Williams, J.**, Panganiban, J., Jones, F., Kimbrough, J., Shih, W., and Kasari, C. (2019), Developmental screening and early intervention in a childcare setting for young children at risk for autism and other developmental delays: A feasibility trial. Autism Research, 12(9):1423-1433. doi:[10.1002/aur.2160](https://doi.org/10.1002/aur.2160)
 
 1. Locke, J., **Williams, J.**, Shih, W. and Kasari, C. (2017), Characteristics of socially successful elementary school-aged children with autism. J Child Psychol Psychiatr, 58(1):94-102. doi:[10.1111/jcpp.12636](https://doi.org/10.1111/jcpp.12636)
+{: .pubs}
 
 [ORCID profile](https://orcid.org/0000-0002-5045-2764)
