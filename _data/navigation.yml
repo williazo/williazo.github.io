@@ -7,7 +7,5 @@ main:
     url: /publications/
   - title: "About"
     url: /aboutme/
-  - title: "Resume"
+  - title: "Resume & CV"
     url: /resume/
-  - title: "CV"
-    url: /cv/
