@@ -1,44 +1,29 @@
-name: Jekyll site CI
+name: Jekyll CI
 
 on:
   push:
     branches:
+      - main
       - master
-      - devbranch
   pull_request:
     branches:
+      - main
       - master
 
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
-    - uses: actions/checkout@v2
-    - name: Build the site in the jekyll/builder container
-      env:
-        GTAG_ANALYTICS: ${{ secrets.GTAG_ANALYTICS }}
-      run: |
-        docker run \
-        -e GTAG_ANALYTICS=$GTAG_ANALYTICS \
-        -v ${{ github.workspace }}:/srv/jekyll -v ${{ github.workspace }}/_site:/srv/jekyll/_site \
-        jekyll/builder:latest /bin/bash -c "chmod 777 /srv/jekyll && jekyll build --future"
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true # runs `bundle install` and caches gems automatically
 
-  # jekyll:
-  #   runs-on: ubuntu-latest
-  #   steps:
-
-  #   - uses: actions/checkout@v2
-
-  #   # Use GitHub Actions' cache to shorten build times and decrease load on servers
-  #   - uses: actions/cache@v1
-  #     with:
-  #       path: vendor/bundle
-  #       key: ${{ runner.os }}-gems-${{ hashFiles('**/Gemfile.lock') }}
-  #       restore-keys: |
-  #         ${{ runner.os }}-gems-
-
-  #   # Standard usage
-  #   - uses:  helaili/jekyll-action@2.0.3
-  #     env:
-  #       JEKYLL_PAT: ${{ secrets.JEKYLL_PAT }}
+      - name: Build site
+        env:
+          GTAG_ANALYTICS: ${{ secrets.GTAG_ANALYTICS }}
+        run: bundle exec jekyll build --future
