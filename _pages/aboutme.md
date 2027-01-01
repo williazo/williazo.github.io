@@ -1,28 +1,13 @@
 ---
-title: "About Me"
+title: "About"
 permalink: /aboutme/
+classes: wide
 ---
-### Hobbies
 
-- Currently learning to rock climb
-- At home bread baker
-- Recreational softball player
-- Trying new recipes
+I'm a biostatistician who likes problems where careful modeling changes a decision. Away from work you'll find me rock climbing, baking bread, playing recreational softball or trying a new recipe.
 
-### Recent Conferences/Academic Trips
-
-- San Diego, California (January 2020, [ICHPS Conference](https://ww2.amstat.org/meetings/ichps/2020/))
-- Denver, Colorado (July 2019, [JSM Conference](https://ww2.amstat.org/meetings/jsm/2019/))
-- Portland, Oregon (June 2019, [WNAR Conference](http://www.wnar.org/Past-Meetings))
-- Philadelphia, Pennsylvania (November 2019, Statistical Horizons Short Course: "Matching and Weighting for Causal Inference with R")
-
-### Personal
-
-- 2020 Dodgers World Series Trophy (November, 2020)
-![2020 WS Trophy](/assets/images/jw_2020_ws_trophy.jpg)
-- Vancouver/Victoria (September, 2019)
-![Butchart Gardens](/assets/images/butchart_garden.jpg)
-*Butchart Garden*
-- Yosemite National Park (April, 2019)
-![El Cap with Half Dome](/assets/images/yosemite_2019.jpg)
-*El Capitan and Half Dome with Bridal Veil Falls*
+<div class="gallery-row">
+<figure style="--r:1.502"><img src="/assets/images/jw_2020_ws_trophy.jpg" alt="With the 2020 World Series trophy"><figcaption>With the 2020 World Series trophy</figcaption></figure>
+<figure style="--r:1.333"><img src="/assets/images/yosemite_2019.jpg" alt="Yosemite, 2019"><figcaption>Yosemite, 2019</figcaption></figure>
+<figure style="--r:0.750"><img src="/assets/images/butchart_garden.jpg" alt="Butchart Gardens, 2019"><figcaption>Butchart Gardens, 2019</figcaption></figure>
+</div>

@@ -15,9 +15,9 @@
 # in the templates via {{ site.myvariable }}.
 title: "Justin Williams"
 title_separator: "|"
-subtitle: "Biostatistics • Data Science • Baseball Analytics"
-email: williazo@ucla.edu
-description: "Personal website, research publications, and software development."
+subtitle: "Data Science • Bayesian Modeling • Production ML"
+email: just.williazo@gmail.com
+description: "Justin Williams, Ph.D.: data scientist building predictive models, from Bayesian methods to production pipelines."
 name: "Justin Williams"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://williazo.github.io"
@@ -40,7 +40,7 @@ author:
   links:
     - label: "Email"
       icon: "fas fa-envelope"
-      url:  mailto:williazo@ucla.edu
+      url:  mailto:just.williazo@gmail.com
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: https://github.com/williazo
@@ -60,7 +60,7 @@ paginate_path: /page:num/
 # Build settings
 markdown: kramdown
 remote_theme: "mmistakes/minimal-mistakes@4.24.0"
-minimal_mistakes_skin: "air" # Options: "air", "contrast", "dirt", "aqua", "default"
+minimal_mistakes_skin: "default" # Options: "air", "contrast", "dirt", "aqua", "default"
 # Plugins (previously gems:)
 plugins:
   - jekyll-paginate
@@ -139,3 +139,10 @@ exclude:
 # -------------------------------------------------------------
 comments:
   provider: false
+
+footer:
+  links:
+    - label: "Blog"
+      url: /year-archive/
+    - label: "Manuscript resources"
+      url: /resources/

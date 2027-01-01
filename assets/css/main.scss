@@ -1,0 +1,39 @@
+---
+---
+
+$primary-color: #7A1F2B;
+$link-color: #7A1F2B;
+$background-color: #ffffff;
+
+@charset "utf-8";
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+h1, h2, h3, .site-title { font-family: "EB Garamond", Georgia, serif; color: #7A1F2B; }
+h2 { border-bottom: 2px solid #B08D57 !important; }
+.page__footer { border-top: 3px solid #B08D57; }
+.btn--primary { color: #fff !important; }
+
+/* Refinements */
+html { font-size: 16px; }
+@media (min-width: 80em) { html { font-size: 17px; } }
+h2 { border-bottom: 1px solid #e3d5bb !important; padding-bottom: .25em; }
+.page__content .btn { font-size: .75rem; padding: .45em .9em; margin-bottom: .5em; border-radius: 3px; text-decoration: none; }
+.page__content .btn--inverse { border: 1px solid #7A1F2B !important; color: #7A1F2B !important; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+.card { border: 1px solid #e6e1d8; border-top: 3px solid #7A1F2B; border-radius: 4px; padding: 0 1rem; }
+.page__content .card h2 { border: 0 !important; margin: .8em 0 .3em; }
+.page__content .card p { font-size: .85em; margin-bottom: .7em; }
+
+.pubs li { font-size: .85em; margin-bottom: .6em; }
+
+.gallery-row { display: flex; gap: .75rem; align-items: flex-start; }
+.gallery-row figure { display: block; margin: 0; flex: var(--r) 1 0; min-width: 0; }
+.page__content .gallery-row img { width: 100%; height: auto; border-radius: 4px; }
+@media (max-width: 600px) { .gallery-row { display: block; } .gallery-row figure { margin-bottom: 1rem; } }
+
+.docs { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 18rem)); gap: 2rem; }
+.page__content .doc img { width: 100%; border: 1px solid #ddd6c8; border-radius: 4px; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+.page__content .doc h2 { border: 0 !important; margin: .5em 0 .2em; }
+.doc p { font-size: .85em; margin-bottom: .6em; }

@@ -1,14 +1,11 @@
 main:
-  - title: "About Me"
-    url: /aboutme
-  - title: "Research/Software/Publications"
-    url: /research
-  - title: "CV"
-    url: /cv
-  - title: "Resume"
-    url: /resume
-  - title: "Blog Posts"
-    url: /year-archive/
-  - title: "Manuscript Resources"
-    url: /resources
-  
+  - title: "Experience"
+    url: /experience/
+  - title: "Projects"
+    url: /projects/
+  - title: "Publications"
+    url: /publications/
+  - title: "About"
+    url: /aboutme/
+  - title: "Resume & CV"
+    url: /resume/

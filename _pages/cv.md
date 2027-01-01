@@ -2,4 +2,6 @@
 title: "Curriculum Vitae"
 permalink: /cv/
 ---
- <iframe src="../pdf_files/Justin_Williams_CV.pdf" width="100%" height="800em"></iframe>
+<meta http-equiv="refresh" content="0; url=/resume/">
+
+The CV now lives on the [Resume & CV](/resume/) page.
