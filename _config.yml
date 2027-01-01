@@ -13,9 +13,12 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Justin Williams | Personal Website
+title: "Justin Williams"
+title_separator: "|"
+subtitle: "Biostatistics • Data Science • Baseball Analytics"
 email: williazo@ucla.edu
-description: "A personal webpage for displaying information on Justin Williams."
+description: "Personal website, research publications, and software development."
+name: "Justin Williams"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://williazo.github.io"
 repository: "williazo/williazo.github.io"
@@ -30,11 +33,10 @@ encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
 author:
-  name : "Justin Williams"
+  name : "Justin Williams, Ph.D."
   avatar: "/assets/images/personal_photo.jpg"
-  bio: "Senior Quantitative Analyst<br/>
-  Los Angeles Dodgers"
-  location: "Los Angeles, CA"
+  bio: "Senior Quantitative Analyst II at the Los Angeles Dodgers"
+  location: "Louisville, CO"
   links:
     - label: "Email"
       icon: "fas fa-envelope"
@@ -57,8 +59,8 @@ paginate_path: /page:num/
 
 # Build settings
 markdown: kramdown
-remote_theme: "mmistakes/minimal-mistakes@4.16.5"
-minimal_mistakes_skin: "mint"
+remote_theme: "mmistakes/minimal-mistakes@4.24.0"
+minimal_mistakes_skin: "air" # Options: "air", "contrast", "dirt", "aqua", "default"
 # Plugins (previously gems:)
 plugins:
   - jekyll-paginate
@@ -98,10 +100,9 @@ defaults:
 timezone: America/Los_Angeles # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 analytics:
-  provider: "google-gtag"
-  google:
-    tracking_id: UA-147241561-1
-    anonymize_ip: false # default
+  provider: false # Set to "google-gtag" if using Google Analytics 4
+  # google:
+  #   tracking_id: "G-XXXXXXXXXX" # GA4 ID (leave commented/false if not using)
 
 # Archives
 #  Type
@@ -132,3 +133,9 @@ exclude:
   - vendor/cache/
   - vendor/gems/
   - vendor/ruby/
+
+# -------------------------------------------------------------
+# Comments (Disable third-party tracking scripts if unused)
+# -------------------------------------------------------------
+comments:
+  provider: false
